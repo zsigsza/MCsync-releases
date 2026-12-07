@@ -67,10 +67,16 @@ What MCsync connects to, and why:
 
 MCsync collects no analytics and sends nothing to its developer.
 
-## Running a server for your group
+## Hosting for your group
 
-The `mcsync-server` downloads (one per system) keep a Minecraft server's mods and files in
-step with a pack. See the release notes for how to set one up.
+Two downloads, separate from the launcher, are for whoever hosts things for the group.
+Each release's notes say how to set it up.
+
+- **[mcsync-db](https://github.com/zsigsza/MCsync-releases/releases?q=mcsync-db&expanded=true):** the
+  MCsync server, which holds the group's modpacks. One person in the group runs it, and
+  everyone connects to it from the launcher.
+- **[mcsync-server](https://github.com/zsigsza/MCsync-releases/releases?q=mcsync-server&expanded=true):**
+  keeps a Minecraft server's mods and files in step with a pack.
 
 ## Not affiliated with Mojang or Microsoft
 
