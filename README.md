@@ -39,21 +39,21 @@ MCsync isn't code-signed, so your system will warn you the first time:
 
 ## Your Minecraft account
 
-**Microsoft sign-in isn't available yet, so MCsync can't start Minecraft yet.** MCsync
-only plays with a Microsoft account that owns Minecraft: Java Edition, and signing in
-needs Mojang to approve MCsync's application for its sign-in service. That approval
-hasn't been granted. Until it is, the launcher installs and syncs modpacks, but starting
-the game is held back.
+**Microsoft sign-in is built, but it doesn't finish yet.** MCsync only plays with a
+Microsoft account that owns Minecraft: Java Edition. Minecraft's sign-in service only
+answers applications that Mojang has approved, and Mojang hasn't approved MCsync yet.
+Until it does, signing in stops at the last step with a message saying so, and the
+launcher can't start the game. It still installs and syncs modpacks.
 
-How it is meant to work: you sign in on Microsoft's own sign-in page, and MCsync never
-sees your password. It then goes through Xbox Live to Minecraft's services, which check
-that your account owns the game and give MCsync your Minecraft profile, and the game
-starts with that profile.
+How sign-in works: on the accounts page, Login with Microsoft shows a short code and
+opens Microsoft's own sign-in page. You enter the code there, so MCsync never sees your
+password. MCsync then goes through Xbox Live to Minecraft's services, which check that
+your account owns the game and give MCsync your Minecraft profile. The game starts with
+that profile. The sign-in tokens stay on your computer.
 
 Offline profiles (just a name, for playing without internet or on offline-mode servers)
-are not a way around that. They can only be added, and only start the game, on a computer
-where a Microsoft account that owns Minecraft has signed in. Test builds made by the
-developer skip that check; the downloads here don't.
+are not a way around that. They can only be added, and only start the game, on a
+computer where a Microsoft account that owns Minecraft has signed in.
 
 ## Privacy
 
@@ -62,8 +62,8 @@ never sent to your group's MCsync server or anywhere else besides Microsoft and 
 
 What MCsync connects to, and why:
 
-- **Microsoft, Xbox Live and Minecraft services:** once sign-in is available, to sign you
-  in, check that you own the game, and launch it.
+- **Microsoft, Xbox Live and Minecraft services:** to sign you in, check that you own
+  the game, and launch it.
 - **Mojang's download servers:** for the game itself, and Java to run it.
 - **Your group's MCsync server:** for the group's modpacks. If you make an account there,
   it's on that server, run by your group; it's separate from your Microsoft account.
@@ -90,3 +90,4 @@ Each release's notes say how to set it up.
 
 MCsync is not an official Minecraft product. It is not approved by or associated with
 Mojang or Microsoft. Minecraft is a trademark of Mojang AB.
+Shell cwd was reset to /mnt/media/Projects/MCsync
